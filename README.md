@@ -6,7 +6,7 @@
 
 ## 🔗 Полезные ссылки
 
-- 🌐 **Ссылка на сам сайт:** [https://your-username.github.io/currency-converter/](https://your-username.github.io/currency-converter/)
+- 🌐 **Ссылка на сам сайт:** [https://baktykul.github.io/Currency-Converter/](https://baktykul.github.io/Currency-Converter/)
 - 💻 **GitHub Repository:** [https://github.com/your-username/currency-converter](https://github.com/your-username/currency-converter)
 - 🎨 **Макет в Figma:** [ссылка на макет](https://www.figma.com/)
 - 📊 **Презентация:** [ссылка на Google Drive](https://drive.google.com/)
