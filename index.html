@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Currency Converter</title>
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'
+    %3E%3Ccircle cx='24' cy='24' r='22' fill='%23ffd166'/%3E%3Ctext x='24' y='32' 
+    text-anchor='middle' font-size='24' font-weight='800' fill='%233a0ca3'%3E$%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+
+  <main class="app">
+
+    <header class="top">
+      <div class="brand">
+        <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffd166"/>
+              <stop offset="1" stop-color="#06d6a0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="22" fill="url(#lg)"/>
+          <text
+            x="24"
+            y="31"
+            text-anchor="middle"
+            font-size="22"
+            font-weight="800"
+            fill="#3a0ca3"
+            font-family="Segoe UI, sans-serif">$</text>
+          <path
+            d="M8 20a17 17 0 0 1 29-8M40 28a17 17 0 0 1-29 8"
+            fill="none"
+            stroke="#3a0ca3"
+            stroke-width="2.5"
+            stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h1>Currency Converter</h1>
+          <p class="sub">Курсы 160+ валют онлайн</p>
+        </div>
+      </div>
+
+      <button
+        id="burger"
+        class="burger"
+        type="button"
+        aria-label="Меню"
+        aria-expanded="false"
+        aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="nav" class="nav" aria-label="Разделы">
+        <button type="button" class="tab on" data-tab="convert">💰 Сумма</button>
+        <button type="button" class="tab" data-tab="rates">📈 Курсы</button>
+        <button type="button" class="tab" data-tab="others">🌍 Сумма в других валютах</button>
+      </nav>
+    </header>
+
+    <section class="card pane" data-pane="convert" id="convert">
+      <label for="amount">Сумма</label>
+      <input id="amount" type="number" min="0" step="any" value="100" inputmode="decimal">
+
+      <div class="chips" id="chips" aria-label="Популярные валюты"></div>
+
+      <div class="pair">
+        <div>
+          <label for="from">Из</label>
+          <div class="sel">
+            <span class="flag" id="flagFrom"></span>
+            <select id="from"></select>
+          </div>
+          <small class="name" id="nameFrom"></small>
+        </div>
+
+        <button id="swap" type="button" aria-label="Поменять валюты">⇄</button>
+
+        <div>
+          <label for="to">В</label>
+          <div class="sel">
+            <span class="flag" id="flagTo"></span>
+            <select id="to"></select>
+          </div>
+          <small class="name" id="nameTo"></small>
+        </div>
+      </div>
+
+      <div class="result-box">
+        <output class="result" id="result">—</output>
+        <button id="copy" type="button">Копировать</button>
+      </div>
+
+      <p class="rate" id="rate" aria-live="polite">Загрузка курсов…</p>
+      <p class="error" id="error" role="alert" hidden></p>
+    </section>
+
+    <section class="card pane" data-pane="rates" id="rates">
+      <h2>Курс за 7 дней</h2>
+      <div id="chart" class="chart">
+        <p class="muted">Загрузка графика…</p>
+      </div>
+    </section>
+
+    <section class="card pane" data-pane="others" id="others">
+      <h2>Эта сумма в других валютах</h2>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <p class="meta" id="meta"></p>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
