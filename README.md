@@ -8,7 +8,7 @@
 
 - 🌐 **Ссылка на сам сайт:** [https://baktykul.github.io/Currency-Converter/](https://baktykul.github.io/Currency-Converter/)
 - 💻 **GitHub Repository:** [https://github.com/your-username/currency-converter](https://github.com/your-username/currency-converter)
-- 🎨 **Макет в Figma:** [ссылка на макет](https://www.figma.com/design/NDOcvAlLtS98VtQ4eVyWBR/Untitled?node-id=1-345&t=rfvBUcikY4Xm1w8r-0)
+- 🎨 **Макет в Figma:** [https://www.figma.com/design/NDOcvAlLtS98VtQ4eVyWBR/Untitled?node-id=1-345&t=rfvBUcikY4Xm1w8r-0](https://www.figma.com/design/NDOcvAlLtS98VtQ4eVyWBR/Untitled?node-id=1-345&t=rfvBUcikY4Xm1w8r-0)
 - 📊 **Презентация:** [ссылка на Google Drive](https://drive.google.com/)
 
 ## ✨ Основные функции
